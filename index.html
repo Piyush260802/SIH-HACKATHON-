@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerCompass - AI-Powered Career Guidance</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fas fa-compass"></i> CareerCompass</h1>
+            </div>
+            <nav class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#assessment">Assessment</a></li>
+                    <li><a href="#explore">Explore Careers</a></li>
+                    <li><a href="#parent">Parent Portal</a></li>
+                    <li><a href="#resources">Resources</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <button class="btn btn-outline">Login</button>
+                <button class="btn btn-primary">Sign Up</button>
+            </div>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Discover Your Perfect Career Path</h1>
+                <p>Get personalized career guidance powered by AI and expert mentors. Explore 500+ career options and make informed decisions for your future.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-large" onclick="showSection('assessment')">Start Free Assessment</button>
+                    <button class="btn btn-outline btn-large" onclick="showSection('explore')">Explore Careers</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>500+</h3>
+                        <p>Career Options</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>10,000+</h3>
+                        <p>Students Guided</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>5000+</h3>
+                        <p>Industry Experts</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Career Guidance">
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose CareerCompass?</h2>
+                <p>Our comprehensive platform provides everything you need for informed career decisions</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>AI-Powered Assessment</h3>
+                    <p>Personalized career recommendations based on your interests, aptitude, and personality</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>500+ Career Options</h3>
+                    <p>Explore traditional and emerging careers from software developer to content creator</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>Expert Mentorship</h3>
+                    <p>Connect with industry professionals for real-world insights and guidance</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Smart Review Analyzer</h3>
+                    <p>AI filters genuine reviews to help you choose the right college or course</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>24/7 AI Assistant</h3>
+                    <p>Get instant answers to your career questions anytime, anywhere</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Parent Portal</h3>
+                    <p>Help parents understand and guide their child's career journey</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Assessment Section -->
+    <section id="assessment" class="assessment-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Career Assessment</h2>
+                <p>Complete this assessment to get personalized career recommendations</p>
+            </div>
+            <div class="assessment-container">
+                <div class="assessment-steps">
+                    <div class="step active" data-step="1">Personal Info</div>
+                    <div class="step" data-step="2">Interests</div>
+                    <div class="step" data-step="3">Career Goals</div>
+                </div>
+                <div class="assessment-content">
+                    <div class="step-content active" id="step1">
+                        <h3>Personal Information</h3>
+                        <form class="assessment-form">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" placeholder="Enter your full name" required>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="age">Age</label>
+                                    <input type="number" id="age" placeholder="Your age" min="10" max="30" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="grade">Current Grade/Class</label>
+                                    <select id="grade" required>
+                                        <option value="">Select Grade</option>
+                                        <option value="8">Class 8</option>
+                                        <option value="9">Class 9</option>
+                                        <option value="10">Class 10</option>
+                                        <option value="11">Class 11</option>
+                                        <option value="12">Class 12</option>
+                                        <option value="graduate">Graduate</option>
+                                        <option value="postgraduate">Post Graduate</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="stream">Stream (if applicable)</label>
+                                <select id="stream">
+                                    <option value="">Select Stream</option>
+                                    <option value="science">Science</option>
+                                    <option value="commerce">Commerce</option>
+                                    <option value="arts">Arts</option>
+                                    <option value="engineering">Engineering</option>
+                                    <option value="medical">Medical</option>
+                                    <option value="not-applicable">Not Applicable</option>
+                                </select>
+                            </div>
+                        </form>
+                        <button class="btn btn-primary next-btn" onclick="nextStep(1)">Next</button>
+                    </div>
+                    
+                    <div class="step-content" id="step2">
+                        <h3>Interest Assessment</h3>
+                        <p>Select the activities you enjoy most</p>
+                        <div class="checkbox-grid">
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="interests" value="creative">
+                                <span class="checkmark"></span>
+                                Creative activities (art, music, writing)
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="interests" value="technical">
+                                <span class="checkmark"></span>
+                                Technical/programming tasks
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="interests" value="social">
+                                <span class="checkmark"></span>
+                                Working with people
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="interests" value="analytical">
+                                <span class="checkmark"></span>
+                                Solving complex problems
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="interests" value="outdoor">
+                                <span class="checkmark"></span>
+                                Outdoor activities
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="interests" value="business">
+                                <span class="checkmark"></span>
+                                Business/entrepreneurship
+                            </label>
+                        </div>
+                        <div class="assessment-actions">
+                            <button class="btn btn-outline prev-btn" onclick="prevStep(2)">Previous</button>
+                            <button class="btn btn-primary next-btn" onclick="nextStep(2)">Next</button>
+                        </div>
+                    </div>
+                    
+                    <div class="step-content" id="step3">
+                        <h3>Career Interests</h3>
+                        <p>What fields interest you?</p>
+                        <div class="radio-grid">
+                            <label class="radio-item">
+                                <input type="radio" name="career-field" value="tech">
+                                <span class="radiomark"></span>
+                                Technology & IT
+                            </label>
+                            <label class="radio-item">
+                                <input type="radio" name="career-field" value="healthcare">
+                                <span class="radiomark"></span>
+                                Healthcare & Medicine
+                            </label>
+                            <label class="radio-item">
+                                <input type="radio" name="career-field" value="business">
+                                <span class="radiomark"></span>
+                                Business & Finance
+                            </label>
+                            <label class="radio-item">
+                                <input type="radio" name="career-field" value="creative">
+                                <span class="radiomark"></span>
+                                Creative Arts & Media
+                            </label>
+                            <label class="radio-item">
+                                <input type="radio" name="career-field" value="education">
+                                <span class="radiomark"></span>
+                                Education & Research
+                            </label>
+                            <label class="radio-item">
+                                <input type="radio" name="career-field" value="other">
+                                <span class="radiomark"></span>
+                                Other (please specify)
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <label for="other-field">If other, please specify:</label>
+                            <input type="text" id="other-field" placeholder="Enter your interest">
+                        </div>
+                        <div class="assessment-actions">
+                            <button class="btn btn-outline prev-btn" onclick="prevStep(3)">Previous</button>
+                            <button class="btn btn-success" onclick="submitAssessment()">Submit Assessment</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Explorer Section -->
+    <section id="explore" class="career-explorer">
+        <div class="container">
+            <div class="section-header">
+                <h2>Explore Career Options</h2>
+                <p>Discover diverse career paths beyond traditional choices</p>
+            </div>
+            <div class="career-search">
+                <input type="text" id="career-search" placeholder="Search for careers...">
+                <button class="btn btn-primary"><i class="fas fa-search"></i> Search</button>
+            </div>
+            <div class="career-categories">
+                <button class="category-btn active">All Careers</button>
+                <button class="category-btn">Technology</button>
+                <button class="category-btn">Healthcare</button>
+                <button class="category-btn">Business</button>
+                <button class="category-btn">Creative</button>
+                <button class="category-btn">Emerging Fields</button>
+            </div>
+            <div class="careers-grid">
+                <div class="career-card" onclick="showCareerDetail('software-developer')">
+                    <div class="career-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Software Developer</h3>
+                    <p>Design and create computer programs and applications</p>
+                    <div class="career-meta">
+                        <span><i class="fas fa-rupee-sign"></i> 3-15 LPA</span>
+                        <span><i class="fas fa-chart-line"></i> High Growth</span>
+                    </div>
+                </div>
+                <div class="career-card" onclick="showCareerDetail('data-scientist')">
+                    <div class="career-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Data Scientist</h3>
+                    <p>Analyze complex data to solve business problems</p>
+                    <div class="career-meta">
+                        <span><i class="fas fa-rupee-sign"></i> 5-25 LPA</span>
+                        <span><i class="fas fa-chart-line"></i> Very High</span>
+                    </div>
+                </div>
+                <div class="career-card" onclick="showCareerDetail('content-creator')">
+                    <div class="career-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Content Creator</h3>
+                    <p>Create engaging digital content for various platforms</p>
+                    <div class="career-meta">
+                        <span><i class="fas fa-rupee-sign"></i> 2-50 LPA</span>
+                        <span><i class="fas fa-chart-line"></i> Growing</span>
+                    </div>
+                </div>
+                <div class="career-card" onclick="showCareerDetail('game-developer')">
+                    <div class="career-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Game Developer</h3>
+                    <p>Design and develop video games for various platforms</p>
+                    <div class="career-meta">
+                        <span><i class="fas fa-rupee-sign"></i> 3-20 LPA</span>
+                        <span><i class="fas fa-chart-line"></i> High Growth</span>
+                    </div>
+                </div>
+                <div class="career-card" onclick="showCareerDetail('ux-designer')">
+                    <div class="career-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>UX Designer</h3>
+                    <p>Create user-friendly interfaces for digital products</p>
+                    <div class="career-meta">
+                        <span><i class="fas fa-rupee-sign"></i> 4-18 LPA</span>
+                        <span><i class="fas fa-chart-line"></i> High Growth</span>
+                    </div>
+                </div>
+                <div class="career-card" onclick="showCareerDetail('digital-marketer')">
+                    <div class="career-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3>Digital Marketer</h3>
+                    <p>Promote products and services through digital channels</p>
+                    <div class="career-meta">
+                        <span><i class="fas fa-rupee-sign"></i> 3-15 LPA</span>
+                        <span><i class="fas fa-chart-line"></i> Growing</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Detail Modal -->
+    <div id="career-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div class="career-detail-content">
+                <div class="career-header">
+                    <div class="career-icon-large">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div>
+                        <h2 id="modal-title">Software Developer</h2>
+                        <p id="modal-description">Software developers design, create, and maintain computer programs and applications. They work with various programming languages to build software solutions for businesses and consumers.</p>
+                    </div>
+                </div>
+                <div class="career-details">
+                    <div class="detail-section">
+                        <h3><i class="fas fa-rupee-sign"></i> Salary Range</h3>
+                        <p id="modal-salary">₹3,00,000 - ₹15,00,000 per year</p>
+                    </div>
+                    <div class="detail-section">
+                        <h3><i class="fas fa-chart-line"></i> Job Growth</h3>
+                        <p id="modal-growth">High demand with 25% projected growth</p>
+                    </div>
+                    <div class="detail-section">
+                        <h3><i class="fas fa-graduation-cap"></i> Education Path</h3>
+                        <ul id="modal-education">
+                            <li>Bachelor's degree in Computer Science</li>
+                            <li>Diploma in Software Engineering</li>
+                            <li>Certification courses</li>
+                        </ul>
+                    </div>
+                    <div class="detail-section">
+                        <h3><i class="fas fa-tools"></i> Required Skills</h3>
+                        <div class="skills-tags" id="modal-skills">
+                            <span class="skill-tag">Programming</span>
+                            <span class="skill-tag">Problem-solving</span>
+                            <span class="skill-tag">Communication</span>
+                            <span class="skill-tag">Teamwork</span>
+                        </div>
+                    </div>
+                    <div class="detail-section">
+                        <h3><i class="fas fa-briefcase"></i> Job Roles</h3>
+                        <div class="job-roles" id="modal-jobs">
+                            <span class="job-role">Frontend Developer</span>
+                            <span class="job-role">Backend Developer</span>
+                            <span class="job-role">Full Stack Developer</span>
+                            <span class="job-role">DevOps Engineer</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" style="width: 100%; margin-top: 20px;">
+                        <i class="fas fa-user-friends"></i> Connect with Industry Expert
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Parent Portal Section -->
+    <section id="parent" class="parent-portal">
+        <div class="container">
+            <div class="section-header">
+                <h2>Parent Portal</h2>
+                <p>Help parents understand and guide their child's career journey</p>
+            </div>
+            <div class="parent-content">
+                <div class="parent-card">
+                    <div class="parent-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3>Rahul Sharma</h3>
+                    <p>Class 11 - Science Stream</p>
+                    <div class="progress-container">
+                        <p>Career Exploration Progress: 75%</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <div class="top-careers">
+                        <h4>Top Career Matches:</h4>
+                        <div class="career-tags">
+                            <span class="career-tag">Software Developer</span>
+                            <span class="career-tag">Data Scientist</span>
+                            <span class="career-tag">Game Designer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="parent-resources">
+                    <h3>Parent Resources</h3>
+                    <div class="resource-cards">
+                        <div class="resource-card">
+                            <h4>Understanding Modern Careers</h4>
+                            <p>Guide to emerging career options for parents</p>
+                            <button class="btn btn-outline">Read Guide</button>
+                        </div>
+                        <div class="resource-card">
+                            <h4>Talking to Your Child</h4>
+                            <p>Effective communication about career choices</p>
+                            <button class="btn btn-outline">View Tips</button>
+                        </div>
+                        <div class="resource-card">
+                            <h4>Financial Planning</h4>
+                            <p>Educational investment planning guide</p>
+                            <button class="btn btn-outline">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-compass"></i> CareerCompass</h3>
+                    <p>Your trusted partner in career guidance and future planning.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#assessment">Assessment</a></li>
+                        <li><a href="#explore">Explore Careers</a></li>
+                        <li><a href="#resources">Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>For Parents</h4>
+                    <ul>
+                        <li><a href="#parent">Parent Portal</a></li>
+                        <li><a href="#">Guidance Resources</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-envelope"></i> info@careercompass.in</p>
+                    <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CareerCompass. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
